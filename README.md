@@ -6,7 +6,7 @@ A quadruped robot designed from scratch, brought into the [Gazebo](https://gazeb
 
 ## Highlights
 
-- **Realistic robot model.** 12 actuated joints (ABAD / HIP / KNEE per leg). Mass and inertia are based on CubeMars AK80-9 actuators, and joint effort limits are capped at the AK80-9's 18 N·m peak torque.
+- **Realistic robot model.** Designed in SolidWorks and exported to SDF for Gazebo. 12 actuated joints (ABAD / HIP / KNEE per leg). Mass and inertia are based on CubeMars AK80-9 actuators, and joint effort limits are capped at the AK80-9's 18 N·m peak torque.
 - **3-DOF leg inverse kinematics.** Closed-form IK for each leg, with a matching forward-kinematics model checked by round-trip tests against the IK.
 - **Leg odometry state estimation.** `leg_odometry.py` estimates body position and velocity from joint encoders, stance-leg kinematics and the IMU. It does not use Gazebo's ground-truth pose.
 - **Several gaits.** Statically stable crawl and wave gaits with CoM shifting and ZMP / capture-point checks, plus a dynamic trot with reactive pitch/yaw correction and a safety abort.
